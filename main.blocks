@@ -1,0 +1,413 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="oLj]?N3%`rr]~SvE~jyM">i</variable><variable id=".;k/[`;v%dAHQ63*-cV0">scoreboard_BotsAll_ArrayListOfText_2D</variable><variable id="8IMeTt-0Da~WA!!N_f~]">j</variable><variable id="Gc|0uw]{*)uzqP]~c%x#">cycle1</variable><variable id="GoIY^Zd/dgmF.wxwf(gs">cycle2</variable><variable id=")4}0^XT^GchC{(XnjnOI">temp</variable><variable id="RffS+WcG,kBh;0GN_dAC">currentPage</variable><variable id="JKlrNu~i4$_DVuKl]5rB">arm2_AngleEst_Int</variable><variable id="%ADd5GO.`$IBLg[y0d{^">driveLastCommand</variable><variable id="|`Ijn{p?$IF:~8w*Qg-v">armLastMoved_Int</variable><variable id="A8Q@n0DSFhn%QNF{N3L7">armLastMoved_BlinkTicks_Int</variable><variable id="od`x1B$;dp:DSt?H|oF+">CTRLBTN_BLINK_TICKS_INT</variable><variable id="%xIc!qjf#;syW|rWhReS">paramCount</variable><variable id="VPB+=!NQUiK~[]Co@hjj">configParam_FieldNames_ArrayOfText</variable><variable id="0h)lJN-^j[%!,V~:ZT^[">selectedParamIndex</variable><variable id="O6Tukv7`BQhe2B`qcp5.">botCount2</variable><variable id="Zm+}8gp.R*A%6){3btgw">page1_selectedBotIndex</variable><variable id=",(zsVM0X-Na^,j3m.0!d">selectedBotId</variable><variable id="5$@ws5LZ0Y4n8K%%d*Kc">scrollOffset</variable><variable id="A/keprs2W@*Js2IILa]2">MAX_CONSOLE_LINES</variable><variable id="qh;{7m7Nf4VcIb?`#Oy8">k</variable><variable id="-flb]5E~CbwoS=Q)+s;:">l</variable><variable id="aP?4$Lnn-.}|?{e2,|[H">prevPage_B_Int</variable><variable id="7c}|]%A+ZCDx|w[Jn7@t">TOTAL_PAGES</variable><variable id="|oJGU@]0amq.*Q^rp-VD">selectedBotGroupChannel</variable><variable id="%z@$w~QjWUzVo1X+bq!)">network_GroupChannel_NetworkDeviceManager_Base0_Int</variable><variable id="w4-XU_eYj6-xX;[HvhmL">network_GroupChannel_MyBotAndController_Base0_Int</variable><variable id="b]/Towb/_nf08hc;QfG4">ctrlTitle</variable><variable id="X|lSLPMu68D.l99XgOpO">ctrlSub</variable><variable id="%P:!*V#%B+,:?aL[[f7v">configBotId</variable><variable id="uWbLD=lbr9,-7Jm}hwy9">ctrlPageNum</variable><variable id="RmXQf)dz(1(m?lw~r1YI">upActive</variable><variable id="Q_-zMchqYHieX38AERHJ">dnActive</variable><variable id=":c(o([.4jMFBM{,j8k5f">ltActive</variable><variable id="pG2j-y9mT/xA_i{:H~S*">rtActive</variable><variable id=")Qh$x8TKIDlu74Ab%L={">aActive</variable><variable id="J,Xx[amugd^^N5ir#U/J">bActive</variable><variable id=";l1q]$0W3[oK,Y)]R;u|">abActive</variable><variable id="QE1RT:_KiGITIq.AOLQ8">menuActive</variable><variable id="o5NWdKa74iO)v:-R.s,7">dpadImg</variable><variable id="cqay4_M.q*J:oKJ5(OPx">cx</variable><variable id="(u+oF=a@QtGi1#]a^)dC">cy</variable><variable id="JStO7e[a}cg_#,@3rr95">colUp</variable><variable id="o`}4P|}jekH.tTykh0K^">colDn</variable><variable id="I_0cY8,z|V:DiVvOV%D/">colLt</variable><variable id="X~vz_;[Uu2z2U`w|!Zvl">colRt</variable><variable id="3+tD/`[],RoGlf%+k=$(">colStop</variable><variable id="j;BB$lgf[N=xsW_xXASV">dpadSprite</variable><variable id="6r[k~c@69r=RysDxA8?8">lblF</variable><variable id=")1.w[n$;!(EK47-C*2c0">lblB2</variable><variable id="TXFuY24-V_XIcWKwQZ^/">lblL</variable><variable id="PF(fTHyq4}bEkfTbhn`A">lblR</variable><variable id="lQCO8=*+os`tKrP]RxUo">turboInd</variable><variable id="^8tu~9Pv6,8I1;__ha29">turboInd_Color_Int</variable><variable id="+Y,}gnP#`N@3~ydXMOd@">ctrlCmdStatus</variable><variable id="Z2J+;0*kY-rTN7v4|=:q">ctrlNav1</variable><variable id="F;JV`lyS3K?#~fB!E_J@">ctrlNav2</variable><variable id="G=.@`Btk]Ef24BI0Eu4@">nextPage_Int</variable><variable id="=dK.JAYnpkOOG#d^OTt6">_debug_Show_Priority_Hi_Bool</variable><variable id="{R!TtY;niogbg6W}H/1;">botChannel</variable><variable id="~`%1AA4pf8f2p,c|#B=(">command</variable><variable id="v?{e1/QD36+:5AxNGySf">debugStatusText</variable><variable id="g`Ag3I0_;$}!gZY(QBia">arm1_AngleEst_Int</variable><variable id="we^=FY}QJ@4%sOIPF$2:">currentValue</variable><variable id=",,sL^bW)3RzV`$41ymv.">configParam_Values_Now_ArrayOfNum</variable><variable id="a*gq)f+?Y@t0@fHNi?(c">minValue</variable><variable id="Tv%0KX5l70jB2a@=o_u7">configParam_Values_Min_ArrayOfNum</variable><variable id="So(uRz1/~x[-{w#;,E0U">newValue</variable><variable id="wmxU3R5oTKrcA?oeIM$*">ctrl2Title</variable><variable id="YPq/:4;QZJMNlR1dHPgD">ctrl2Sub</variable><variable id="xW:3QVvKiB9AuUFX$:]E">ctrl2PageNum</variable><variable id="Gn.IKUwtGG5L@`[@Rs-e">dpadImg2</variable><variable id="rQqR6o#]1#K/DWQ^~UqZ">cx2</variable><variable id="bq^SfTNVZ.aqN=.??gR{">cy2</variable><variable id="=b|2I=fBN7=l+:cV:}.Z">dc</variable><variable id="`2x-~gwnEekj?gxSaAp`">dpadSprite2</variable><variable id=",U]m97]7.n5BIjqyWu(|">lblU</variable><variable id="/1Bi)V^!4KpVa7Q+^}1.">lblD</variable><variable id="lU.*0NCb[_]zfkM1QGmQ">lblL2</variable><variable id="J6nsaC^T2)=xkAp-Emn_">lblR2</variable><variable id="IsL/T^^iFLs1-MN~_Yy!">valX</variable><variable id="yT$EQoOyT9y/+j8?XR,~">arm1Label</variable><variable id="$q.F^3mb%yK)4s?%h=Qg">arm1AngleText</variable><variable id="3:;6_KT74]ocVvHotprt">arm1Angle_Color_Int</variable><variable id="QCQ*pb)xt/rzU#5POE8K">arm2Label</variable><variable id="*toMu;7!;nj$~qf%h=T8">arm2AngleText</variable><variable id="nfNKP:iqDJymq)tRSLM@">arm2Angle_Color_Int</variable><variable id="N`r)W.mgU;.:#71;aU=B">ctrl2CmdStatus</variable><variable id="-UfR%6|NS0cZ6@K!S_uk">ctrl2Nav1</variable><variable id="uLLoW8hmPxnps@r5zWa4">ctrl2Nav2</variable><variable id="%^d@bW{qL1g7mb2fTw)c">_codeComment_AsText</variable><variable id="hun*e*^%7c!Mb~_=uQkp">network_DataPacket_Rcvd_FieldNames_ArrayListOfText</variable><variable id="8plhdW;[H-_3qV5LyP7v">scoreboard_ColumnFrontend_TitleNames_ArrayListOfText</variable><variable id="yych#L4AV),Xf5R%*cfO">scoreboard_ColumnBackend_FieldNames_ArrayListOfText</variable><variable id="dI6Js+AaJDqM8zP3jZ|Y">currentValue2</variable><variable id="/0lNOK6Yd;6$pOkQ#P^_">maxValue</variable><variable id="parjUy=KP29O*fh?yx2J">configParam_Values_Max_ArrayOfNum</variable><variable id="A!9#3H4s}z%8KL8lxBPF">newValue2</variable><variable id="B_OfUYxyAAiH!@%l[[@4">scoreboard_BotsAll_ArrayList_2D_StopFreeze_Bool</variable><variable id="/VE!bc?szkf`ViuKp{pj">network_DataPacket_Rcvd_Str</variable><variable id="+$1vE0/PcW@)+NzU_p[n">_debug_Show_Priority_Lo_Bool</variable><variable id="~.6sph`^^d]aFMg[5QL+">network_DataPacket_Rcvd_ParsedIntoKeyValuePairs_ArrayList</variable><variable id="s,+FHi:|[BYJ(,1tGTPw">network_DataPacket_Rcvd_MessageHeader_Key_AsBotId_Str</variable><variable id="U80.k~_^G_q9p%/DB!D8">network_DataPacket_Rcvd_MessageHeader_Value_AsBotId_Str</variable><variable id="s@@pFl{vWn2ILmz1!d_p">scoreboard_Bot_Found_Bool</variable><variable id="gdT~X9sVWPMy+]g%N$%k">scoreboard_botsingle_arraylistoftext_1d</variable><variable id="H@Eu5q4D~;9`w)+bg_iU">scoreboard_BotSingle_KeyValuePairs_ArrayListOfText_1D</variable><variable id="L`[fl.8_7GPj778/W?l,">cycle_Current_Int</variable><variable id="645o0,T{o$eRQXqo/Yzb">scoreboard_botsingle_columndata_1d</variable><variable id="$]#fW(iP+/g9qI*AH*g[">scoreboard_botsingle_columndata_1d2</variable><variable id="vtYit-4iK(RjyM!qr_9%">scoreboard_Server_SerialPrint_RawScores_Bool</variable><variable id="Hr.lw:G1xO/cBF9qT|/$">paramCount2</variable><variable id="vo,MT!aggUQZn|U?i3,!">botCount3</variable><variable id=":|)2]!Sbv_;EmKH%}bga">datPayload</variable><variable id="vg{}-kiRw1{QC!6[zqWG">eqIdx</variable><variable id="|7WVH^k08CU8J:3!(XqL">datParamName</variable><variable id="O7im^VAk%X8kQ!.D]lD[">datParamVal</variable><variable id="p*6[pFU%hJ4D*}nS6?qg">pIdx</variable><variable id="qG`GIW`m^Nj)m[f]RQ=M">autoChStr</variable><variable id="d}pzp2KF#tvsS]r).TQR">paramName</variable><variable id="*;$=ml8K^|K%~:h}.Dhg">paramValue</variable><variable id="D6Pzme]t%|;Y$ovKYE)4">cfgAbbrMenu</variable><variable id="V/ZE4?)/L!JOCpb,dTF1">cfgLastSentMsg</variable><variable id="(8#*ngd,8]mzdTC7eS7}">chStrM</variable><variable id="=|+mdHk;n!%qUYtUTraf">m</variable><variable id="]2*:J|1RzbQq%*lKFt0D">configParam_AbbrevNames_ArrayOfText</variable><variable id="W3:sD;7IQ]:$ox`gUE.q">botIndex</variable><variable id=")xf^WNON`FX(-%|4uV!]">title</variable><variable id="@w#%@,?V}[g!ByUx}#|8">pageNum</variable><variable id="[U]JE5hK{@kApNMxw]R(">netSub</variable><variable id="e8(+a;tA[*osSQt-O6gH">yPos</variable><variable id="`s~BdIbHeLQN.)qHu/.6">upArrow</variable><variable id="pk44hV1;p2v]WFn!Soob">headerText</variable><variable id="L#D0K4iW,~ze#Y6x7/{h">header</variable><variable id="mbk-b!UW4A]Iu{-/KCB7">botCountNow</variable><variable id="oR?EqYw{PSObguNBlk7z">foundIdx</variable><variable id="c|0a]WFd#Z7T.B)d]FHs">fi</variable><variable id="1GQP-#z]eIr==3ja^Pi{">visibleBots</variable><variable id="~s|)xCWYB;Z4RDuunI1@">bot</variable><variable id="?|,d[5_|Z-rgzTP(U}NS">age</variable><variable id="j`vNNx6S$4XK0OfBz3LU">botLine</variable><variable id="sht|I^aBF/U,9hIM~{-A">actualBotIndex</variable><variable id="QtND6i7AeKl0bV[n|LZ$">color</variable><variable id="HvF~MwpL@c3p2]O:vt,y">botText</variable><variable id="vInuvoHiLbt|ny`$td9K">LINE_HEIGHT</variable><variable id="LyE07=]ckBNLldjBW6YU">maxScrollOffset</variable><variable id="KKH0k6_Kr6srMKqu;Q(!">downArrow</variable><variable id="cb3lXCmYnw=NJN.(14cq">navNet1</variable><variable id="KJ*g[5Jk}c6B2D.i%_L-">navNet2</variable><variable id="6q:PJfn,1f{1Z}g??uvT">cfgLabel</variable><variable id="lNoO:{X}?MyW6toVU/rN">cfgBotId</variable><variable id="$Gv.Oj88N]`sk.~v{M#^">configPageNum2</variable><variable id="2|=lOc:bfs=unhFD?+Ih">cfgSentLabel</variable><variable id="Gy:n$m9yQG~aWxE[{A#i">s</variable><variable id="A+8u$jNf$eG7j9udmj!W">selColor</variable><variable id="Qs7_ZQYCq`R+=1l1waX?">cfgAbbrNames</variable><variable id="k8k1o4+dTX6[TN2bz[a?">cfgEditBox</variable><variable id="v!B)_q8YxCwdb*WD/R4%">editColor</variable><variable id="sK3HG-vG`A,Mt,20[Qj.">cfgDpad</variable><variable id="1IIe~.+,.x53Wr@Rzkj@">dx</variable><variable id="mv}i{F/rl|#ggp{ko}$Y">dy</variable><variable id="{/T8zRBX:BZ!wnb[uNk_">dc2</variable><variable id="fU^6708Q}wwlP/8E+vsy">cfgDpadSpr</variable><variable id="|=aELdUS)8T29fZsPoVB">cfgCh</variable><variable id="{)V+^5aVhw:O$;G3NCMm">cfgMF</variable><variable id="n8FjOj^+YS`}tOu!OqSG">cfgMB</variable><variable id="SD#$_PkWAGBsX#9Y]+M:">cfgML</variable><variable id="c?iKmF!RSMC/FQd%?mK6">cfgMR</variable><variable id="(Uj~#*s[^~9+]JLG!2w@">cfgTF</variable><variable id="$+1F-0##LA$1-On43Z=o">cfgTB</variable><variable id="#S]:pg:z!xM6OCWXrT9i">cfgTT</variable><variable id="7U*}~,r*:.xh12x$Y:XP">cfgS1</variable><variable id="2U:xGb!8wC9pmHo(mssw">cfgS2</variable><variable id="[^FoF,WO1ZWiLyTcAu(8">cfgS3</variable><variable id="rt[R.S]cp|)i[rN$~`Ol">cfgNav1</variable><variable id="HCMXH}7!X8Vx*4X.^9mQ">cfgNav2</variable><variable id="BwqYD[3N@9xbs-il.INY">network_datapacket_rcvd_a_keyvaluepair</variable><variable id="H4sg+97-~J?xMebOb#j/">keyvaluepair_key</variable><variable id="8N@ycyHp`}KH!`82jEVt">keyvaluepair_value</variable><variable id="7*F#Go~Q$mPJtGUKgBSm">result</variable><variable id="@`Q7zij@k~KsOz~9=-fG">direction</variable><variable id="`O}Z^p)JDnQ+91nXP%w_">isMoving</variable><variable id="I8F9+*cd3uoznZ.tv%$m">isTurbo_Bool</variable><variable id="z}-Y#a:8dHTC9=hw[5[o">driveIdleCount</variable><variable id="DEtnH|H8j_*WezP/b6-h">driveRenderKey_Str</variable><variable id="2DjU#l~`K+GXg_.2|:bo">lastDriveRenderKey_Str</variable><variable id="GNhnc566]D0ZA!5GW.B0">menuPressedNow_Bool</variable><variable id="Rug%@C!U,.M[5#P1SjYv">prev_Ctrl1_MenuPressed_Bool</variable><variable id="1t$C~|uduUX%kE5AP62i">ctrlBtnA_BlinkTicks_Int</variable><variable id="0y-@b(TkezL/Sc?qA!6M">blinkExpired_Bool</variable><variable id="EkC-ppY*8lwCk#8SKcc2">ctrlBtnB_BlinkTicks_Int</variable><variable id="U^-o*Kj-y}QlhuFh**R}">ctrlBtnAB_BlinkTicks_Int</variable><variable id="=M%m|o`$/?UdI}@(D}SR">cfgBlinkOn</variable><variable id="M!b#$Q_Jzzm7Np]G^OJw">_system_Github_VER_STRING</variable><variable id="NiklAqD!R]X(g@QKQ1mm">_comment_String</variable><variable id=",dR,OpALi`0}S-G)L3f,">page2_selectedBotIndex</variable><variable id="J#B?KED_ZyM9BN#7.Is`">isScrollPaused</variable><variable id="@!02a=^wqy5pzjiKPcVd">navText</variable><variable id="gr/}Q[az}Z}f$j:H]vQ/">nav</variable><variable id="uGA^WzseQ~(687?sNB3m">prevPage</variable><variable id="bc.rE@$vTS@R6gSzW]K7">configPageNum</variable><variable id="#iX%+xCON|IMD(KcGmpG">nextPage</variable><variable id="7fpA/!p7G$#%PhnVW5z4">botChannelStr</variable><variable id="wE@[1EOMSh/}G*5k[;#G">title3</variable><variable id="JMP(4~-@`Q20jEyXvM1E">pageNum3</variable><variable id="1g~6(d1V8pB]xATzvv-$">yPos2</variable><variable id="3L`_!BX-Pb[@QRh]PetM">ch</variable><variable id="td;UL6eFBBpD^#_P~RLd">botCount</variable><variable id="]N[_eV,{Yc_4V=Rgsa~x">freezeText</variable><variable id="XLE#5w[(GSk%3~7M|*gF">nav3</variable><variable id="[@I`|fwENd(GIJPQ=5G{">title2</variable><variable id="FbAH^A}QM4#)aR`Zzq*H">pageNum2</variable><variable id="aVR)mHKRWtNQ-hf#cnjZ">botData</variable><variable id="BxwkgU?}D%%CMU2ms?0h">wl</variable><variable id="*Bgs7B+(/.y!-k.q`SEQ">wr</variable><variable id="c3G,I://reO+:7^@l5(p">w2l</variable><variable id="^qOm;,|(.!G=Fi/0-mL[">w2r</variable><variable id="#E08+1jKIONfQ?wkiGDt">al</variable><variable id="u4s+,V^4MpbG4fdS75(^">ar</variable><variable id="Ii2_y4@]1=!@rUHY7ui6">carCenterX</variable><variable id="G?gHB#y6p#gKlIHhE!LA">carCenterY</variable><variable id="GFg^iAr4Mb9U36|:yGz7">carWidth</variable><variable id="XcxbFvHhnk3M/fB@s;0C">carHeight</variable><variable id="tikgfM=@m*eVE{#$:wg3">carLeft</variable><variable id="ZZdc=fa6B}xy+w(u1k-!">carRight</variable><variable id="L*vsDHqYEH+9/]AZd*xf">carTop</variable><variable id="pCxg=swJxUpL@b@:_}8;">carBottom</variable><variable id="z-mT6fmV(ww.y[UTb+97">carBody</variable><variable id="RCsepSJRz:#*nmbYYpR,">carSprite</variable><variable id="GZF(7*Nj@(vq?M3HwsV:">wheelWidth</variable><variable id="5HSdhk=7)(sDQgG:-CHi">wheelHeight</variable><variable id="qxQLX/(wGPjiETX$SqyN">wheelsImg</variable><variable id="l;V~CCQXR=`k~w(dh-W_">wheelsSprite</variable><variable id="(SxX6qoe*#-%wDNd.Ap(">servoImg</variable><variable id="WU[:B@O;gu,2*#8Uh#lr">leftArmLength</variable><variable id=".r082+}yxy@mgdJF[Xs:">rightArmLength</variable><variable id="t,sw%I^|CiM[QNR5]Xj3">servoSprite</variable><variable id="PDNL#KBO!td4wb5Vu%U3">wlText</variable><variable id="uO+MH5nMqy?rpJ9,V}zi">wrText</variable><variable id="M}e[XuN^+KT-r:RS3DN5">w2lText</variable><variable id="qB{4v_gFIsVhF$+F#Kiv">w2rText</variable><variable id=";5GScSYCMreMwd@$Ru[p">alText</variable><variable id="-?K7O3~o*hxjH}:?{9xr">arText</variable><variable id="Gxx.L9_}cWrM9*.qq[4F">botIdText</variable><variable id="DGqk3$(A1sQ~KY.knCk2">info2</variable><variable id="1s@S_bi%YXw7seIFWb38">nav2</variable><variable id="iFIRqL5)*Mp9q9W3pKkA">titleText</variable><variable id="mZSv@k^$q3j.NA64hDd=">configTitle</variable><variable id="8`Q1V|Bu)mxX(8!bPIf3">pageNumText</variable><variable id="qtvLRqkJn(G~17gXf48T">yPosConfig</variable><variable id=";x?9IY}zH%-cNwj3/qoi">paramLine</variable><variable id="gZZH/G.{~W1ZeggL+-*G">paramColor</variable><variable id="rY;Ll/|=%(Z;t@LgmTyv">paramText</variable><variable id="2zF`/MV;Vko/U[I3MH=q">debugStatus</variable><variable id="jg=Jn/XDn{5|lhwH[`A_">configNav</variable><variable id="PY,FmF;o7EU=UV^(?|Ba">maxIndex</variable><variable id="eOz}_^br?[}PSA;MWT58">maxOffset</variable><variable id="7;2~kFi#lP?~jRh(4RBD">maxParamIndex</variable><variable id="^,@rdj?NGa32fMk=5Dr1">configParam_DisplayNames_ArrayOfText</variable><variable id="{x*1Tck5aVEmaoF)N.NQ">network_GroupChannel_ScoreboardServer_BASE0_INT</variable><variable id="qIQ)mbgnp;EFZ]Jw)`fQ">savedBotId</variable><variable id="Ml*2VpGuLnSBWF5j##,%">savedBotCh</variable><variable type="KIND_SpriteKind" id="-3r=/?s3nMgD9jIBH{a`">Player</variable><variable type="KIND_SpriteKind" id="6Dp0K,/R]-jp;mQWds{r">Projectile</variable><variable type="KIND_SpriteKind" id="Lu{a+H=Pc:EX#1%-%}p$">Food</variable><variable type="KIND_SpriteKind" id=")*]XDw%)4v[jk(9:f95f">Enemy</variable><variable type="KIND_SpriteKind" id="olMo-hLkQx^ks?C;tF6l">Text</variable></variables><comment id=")SFAb@*O`89A)u+;sGvS" x="7566" y="13394" w="280" h="120">
+let lastArmCmd_Sent_Str = ""
+</comment><comment id="WovbvI`E3rsbUea:aGR/" x="7891" y="13394" w="210" h="120">
+let leftArmLength = 0
+</comment><comment id="p(Js(F6BPQH#1--v%WO?" x="8146" y="13394" w="160" h="120">
+let newValue = 0
+</comment><comment id="XkuHUHdUkDgS!HAce)DN" x="8351" y="13394" w="480" h="240">
+jwc-26-0518-1920: UPDATED - 3-Screen Navigation (Wrap-Around) with Drive Control
+jwc-26-0518-1920: Screen 0: Bot List (Up/Dn=highlight, Menu=selectâ†'Screen1)
+jwc-26-0518-1920: Screen 1: Drive Control (D-pad=drive, A=armUp, B=armDn, A+B+Dpad=turbo, Menuâ†'Screen2)
+jwc-26-0518-1920: Screen 2: Config (Up/Dn=select, L/R=edit, A=send, Menuâ†'Screen0 wrap)
+jwc-26-0518-1920: Navigation: Menu always goes NEXT, wraps from Screen2â†'Screen0
+jwc-26-0518-1920: Buttons: D-pad(4) + A + B + Menu = 7 buttons
+</comment><comment id="`@LRpmpCqCdbDpxM{b#(" x="8876" y="13394" w="480" h="360">
+jwc-26-0518-1920: ARCHIVED renderPage3_Settings (was Page 3, no longer separate screen)
+jwc-26-0518-1920: ORIGINAL \/
+// Page 3 (currentPage=2): Settings/Status (placeholder)
+function renderPage3_Settings () {
+// Blue background
+scene.setBackgroundColor(8)
+sprites.destroyAllSpritesOfKind(SpriteKind.Text)
+title3 = textsprite.create("SETTINGS/STATUS", 0, 1)
+title3.setPosition(80, 10)
+pageNum3 = textsprite.create("[3/3]", 0, 5)
+pageNum3.setPosition(145, 10)
+// Display basic settings
+yPos2 = 30
+ch = textsprite.create("Network Ch: " + network_GroupChannel_MyBotAndController_Base0_Int, 0, 15)
+ch.setPosition(80, yPos2)
+yPos2 += 15
+botCount = textsprite.create("Bots: " + scoreboard_BotsAll_ArrayListOfText_2D.length, 0, 15)
+botCount.setPosition(80, yPos2)
+yPos2 += 15
+let freeze = scoreboard_BotsAll_ArrayList_2D_StopFreeze_Bool ? "FROZEN" : "Active"
+let freezeColor = scoreboard_BotsAll_ArrayList_2D_StopFreeze_Bool ? 2 : 4
+freezeText = textsprite.create("Status: " + freeze, 0, freezeColor)
+freezeText.setPosition(80, yPos2)
+nav3 = textsprite.create("A:Next B:Back", 0, 7)
+nav3.setPosition(80, 112)
+}
+</comment><comment id="[HY``yT9K*lBmRFjFAtJ" x="9401" y="13394" w="480" h="360">
+jwc-26-0518-1920: ARCHIVED renderPage2_DetailedView (was Page 2, replaced by Drive Control)
+jwc-26-0518-1920: ORIGINAL \/
+// Page 2 (currentPage=1): Detailed Bot View - Top-down car visualization
+function renderPage2_DetailedView () {
+// Black background
+scene.setBackgroundColor(15)
+sprites.destroyAllSpritesOfKind(SpriteKind.Text)
+// Title bar - White text
+title2 = textsprite.create("DETAILED BOT VIEW", 0, 1)
+title2.setPosition(80, 10)
+pageNum2 = textsprite.create("[2/3]", 0, 1)
+pageNum2.setPosition(145, 10)
+// Get most recent bot data (first in sorted list)
+if (scoreboard_BotsAll_ArrayListOfText_2D.length &gt; 0) {
+botData = scoreboard_BotsAll_ArrayListOfText_2D[0]
+// Extract telemetry values
+// S1L - Front-Left wheel
+wl = botData[2]
+// S0R - Front-Right wheel
+wr = botData[3]
+// S3L - Rear-Left wheel
+w2l = botData[4]
+// S2R - Rear-Right wheel
+w2r = botData[5]
+// S7L - Left servo arm
+al = botData[6]
+// S6R - Right servo arm
+ar = botData[7]
+// Car body dimensions and position - Double height
+carCenterX = 80
+carCenterY = 60
+carWidth = 30
+// Doubled from 20 to 40
+carHeight = 40
+carLeft = carCenterX - carWidth / 2
+carRight = carCenterX + carWidth / 2
+carTop = carCenterY - carHeight / 2
+carBottom = carCenterY + carHeight / 2
+// Draw car body (rectangle) - Yellow
+carBody = image.create(160, 120)
+// Yellow outline (color 5)
+carBody.drawRect(carLeft, carTop, carWidth, carHeight, 5)
+carSprite = sprites.create(carBody, SpriteKind.Text)
+carSprite.setPosition(80, 60)
+// Wheel dimensions
+wheelWidth = 8
+wheelHeight = 6
+// Draw wheels (4 small rectangles at corners) - Bright Blue
+wheelsImg = image.create(160, 120)
+// Front-Left wheel
+// Bright blue (color 8)
+wheelsImg.fillRect(carLeft - wheelWidth - 2, carTop - 2, wheelWidth, wheelHeight, 8)
+// Front-Right wheel
+// Bright blue
+wheelsImg.fillRect(carRight + 2, carTop - 2, wheelWidth, wheelHeight, 8)
+// Rear-Left wheel
+// Bright blue
+wheelsImg.fillRect(carLeft - wheelWidth - 2, carBottom - wheelHeight + 2, wheelWidth, wheelHeight, 8)
+// Rear-Right wheel
+// Bright blue
+wheelsImg.fillRect(carRight + 2, carBottom - wheelHeight + 2, wheelWidth, wheelHeight, 8)
+wheelsSprite = sprites.create(wheelsImg, SpriteKind.Text)
+wheelsSprite.setPosition(80, 60)
+// Draw servo arms (lines extending from car sides) - Bright Orange, 2x length, 3x width
+servoImg = image.create(160, 120)
+// Left servo arm - horizontal thick line extending left (2x length, 3x width)
+// Doubled from 15 to 30
+leftArmLength = 30
+// Draw 3 parallel lines to make it 3x wider
+// Top line
+servoImg.drawLine(carLeft, carCenterY - 1, carLeft - leftArmLength, carCenterY - 1, 4)
+// Middle line
+servoImg.drawLine(carLeft, carCenterY, carLeft - leftArmLength, carCenterY, 4)
+// Bottom line
+servoImg.drawLine(carLeft, carCenterY + 1, carLeft - leftArmLength, carCenterY + 1, 4)
+// Right servo arm - horizontal thick line extending right (2x length, 3x width)
+// Doubled from 15 to 30
+rightArmLength = 30
+// Draw 3 parallel lines to make it 3x wider
+// Top line
+servoImg.drawLine(carRight, carCenterY - 1, carRight + rightArmLength, carCenterY - 1, 4)
+// Middle line
+servoImg.drawLine(carRight, carCenterY, carRight + rightArmLength, carCenterY, 4)
+// Bottom line
+servoImg.drawLine(carRight, carCenterY + 1, carRight + rightArmLength, carCenterY + 1, 4)
+servoSprite = sprites.create(servoImg, SpriteKind.Text)
+servoSprite.setPosition(80, 60)
+// Display parameter labels with variable names - Bright Green values
+// Front-Left wheel (WL) - S1L
+// Bright green (color 7)
+wlText = textsprite.create("S1L:" + wl, 0, 7)
+wlText.setMaxFontHeight(5)
+wlText.setPosition(carLeft - 10, carTop - 8)
+// Front-Right wheel (WR) - S0R
+// Bright green
+wrText = textsprite.create("S0R:" + wr, 0, 7)
+wrText.setMaxFontHeight(5)
+wrText.setPosition(carRight + 15, carTop - 8)
+// Rear-Left wheel (W2L) - S3L
+// Bright green
+w2lText = textsprite.create("S3L:" + w2l, 0, 7)
+w2lText.setMaxFontHeight(5)
+w2lText.setPosition(carLeft - 10, carBottom + 8)
+// Rear-Right wheel (W2R) - S2R
+// Bright green
+w2rText = textsprite.create("S2R:" + w2r, 0, 7)
+w2rText.setMaxFontHeight(5)
+w2rText.setPosition(carRight + 15, carBottom + 8)
+// Left servo arm (AL) - S7L
+// Bright green
+alText = textsprite.create("S7L:" + al, 0, 7)
+alText.setMaxFontHeight(5)
+alText.setPosition(carLeft - leftArmLength - 10, carCenterY)
+// Right servo arm (AR) - S6R
+// Bright green
+arText = textsprite.create("S6R:" + ar, 0, 7)
+arText.setMaxFontHeight(5)
+arText.setPosition(carRight + rightArmLength + 10, carCenterY)
+// Display bot ID - White text
+// White
+botIdText = textsprite.create("Bot: " + botData[0], 0, 1)
+botIdText.setMaxFontHeight(5)
+botIdText.setPosition(80, 25)
+} else {
+// No bots available
+info2 = textsprite.create("No bots detected", 0, 15)
+info2.setPosition(80, 60)
+}
+// Navigation
+nav2 = textsprite.create("A:Next B:Back", 0, 7)
+nav2.setPosition(80, 112)
+}
+</comment><comment id="=/fm(4DII:6e$-6B$E_u" x="9926" y="13394" w="480" h="240">
+jwc-26-0518-1920: ARCHIVED forever loop - was: v0.1.x comment holder
+jwc-26-0518-1920: ORIGINAL \/
+forever(function () {
+_codeComment_AsText = "v0.1.x"
+})
+jwc-26-0518-1920: ORIGINAL /\
+</comment><comment id="NvcA+LzmEFYU,LoWr|zd" x="10451" y="13394" w="480" h="120">
+jwc 26-0713: identity of the highlighted bot so the cursor follows the SAME micro:bit
+</comment><comment id="Z:ytO{10J3XwsP!Z[rRu" x="10976" y="13394" w="480" h="120">
+across sorts/adds/deletes (a bare index drifts when the list changes). Resolved back to
+</comment><comment id="pA{6Bg@ZvRi5t..Tq4Dm" x="11501" y="13394" w="480" h="120">
+an index every render inside renderPage0_BotList.
+</comment><comment id="x:IG+n3QQ9NFJ$:FyHvE" x="12026" y="13394" w="480" h="120">
+jwc-26-0523-1900: REPLACED arm-mode state (currentArmMode_Int + prevAB_Chord_Bool) and chord-undo state with arm-angle estimate vars \/
+</comment><comment id="~jMkbniB9|,F[k*:`OKT" x="12551" y="13394" w="480" h="120">
+Arms moved to their own page (Control_2, page idx 1) using D-pad mapping (L/R=arm1, U/D=arm2),
+</comment><comment id="!9C8qgFgjjVF}a0hGxh$" x="13076" y="13394" w="480" h="120">
+so arm-mode toggle + chord-undo are no longer needed. Each arm has its own dedicated D-pad direction.
+</comment><comment id="VLTcvK2hpsl;$]5{K{T[" x="13601" y="13394" w="480" h="120">
+arm1_AngleEst_Int / arm2_AngleEst_Int: controller-side estimate of current arm angle (0-220); incremented/decremented by ±3 on each sent arm cmd, matching bot's increment (jwc-26-0523-0800)
+</comment><comment id="hL;aB2Sb}//-8:%!dT$5" x="0" y="17872" w="480" h="120">
+armLastMoved_Int: 0=none, 1=arm1 just moved (for green flash on Control_2), 2=arm2 just moved
+</comment><comment id="d}AKdTjU,g-[OBlp88P7" x="525" y="17872" w="280" h="120">
+ORIGINAL (jwc-26-0523-0300):
+</comment><comment id="_WEl|n6u*~ygP6C0`^1%" x="6326" y="13394" w="260" h="120">
+let currentArmMode_Int = 1
+</comment><comment id="*c3w/c,Zqk-YFaB|[b%(" x="850" y="17872" w="290" h="120">
+let prevAB_Chord_Bool = false
+</comment><comment id="XUK)!nQ1U?|]/-)zo9WG" x="1185" y="17872" w="280" h="120">
+ORIGINAL (jwc-26-0523-0700):
+</comment><comment id="Yso!WXp$ArQD5Ni/@a.F" x="1510" y="17872" w="320" h="120">
+let lastArmCmd_Sent_Tick_Int = 0
+</comment><comment id="V!{lcGfIfhiB/t!DxP5f" x="1875" y="17872" w="390" h="120">
+const LAST_ARM_UNDO_WINDOW_MS_INT = 250
+</comment><comment id="R%[$EN,RgPJ?Q`Bhb-[(" x="2310" y="17872" w="480" h="120">
+jwc-26-0523-2000: REPLACED arm initial angles 90 -&gt; 0 (start at min so user can only ramp up; matches typical "rest" position) \/
+</comment><comment id="JAAq$Cr3dj3oV@:4tnF$" x="2835" y="17872" w="480" h="120">
+PRIOR (jwc-26-0523-1900): let arm1_AngleEst_Int = 90; let arm2_AngleEst_Int = 90
+</comment><comment id="vp{kvD5|*PKyH]^idHjq" x="3360" y="17872" w="480" h="120">
+jwc-26-0523-2300: REMOVED - prev_Ctrl2_DpadHeld_Bool no longer needed (Control_2 D-pad is now static Program-style; no per-tick highlight refresh) \/
+</comment><comment id="SCt*37Zf;4jm56)S,6@x" x="6631" y="13394" w="160" h="120">
+let w2r = ""
+</comment><comment id="SKbm;[jYkei$9Tv7sqT;" x="3885" y="17872" w="480" h="120">
+PRIOR (jwc-26-0523-2000): let prev_Ctrl2_DpadHeld_Bool = false
+</comment><comment id="g7ziOR2x,pz87hy,]OD9" x="4410" y="17872" w="480" h="120">
+jwc-26-0518-1920: ARCHIVED duplicate variable declarations (were at lines 918-1000 in original)
+</comment><comment id="!432~cupRM_CFdDEN/bg" x="4935" y="17872" w="280" h="120">
+jwc-26-0523-2300: REMOVED /\
+</comment><comment id="6FO%=-GlE{mZ3%py4xms" x="5260" y="17872" w="220" h="120">
+let botChannelStr = ""
+</comment><comment id="wI6P?GDQLx@*Fj^`O{yl" x="5525" y="17872" w="160" h="120">
+let w2l = ""
+</comment><comment id="V_{NPoA80-P($Efa?E4z" x="5730" y="17872" w="260" h="120">
+let servoImg: Image = null
+</comment><comment id="@8YLP-cL`|EW:5Ibi)`0" x="6035" y="17872" w="160" h="120">
+let wr = ""
+</comment><comment id="363!XoKQ7r1AaYv3jY#a" x="6240" y="17872" w="480" h="120">
+jwc-26-0523-2100: NEW - Tracks B button state on Control_1 across polling ticks so the right-side TURBO indicator updates on both press AND release (per-tap onEvent doesn't fire on release)
+</comment><comment id="nJ=Ux?50vaE.Wr_6@l~v" x="6765" y="17872" w="160" h="120">
+let nextPage = 0
+</comment><comment id="rrFiD2xN`L_G7KG6i5W/" x="6970" y="17872" w="480" h="120">
+jwc-26-0518-1920: These were duplicate 'let' declarations that appeared after the forever() block
+</comment><comment id="]Z*zkMtN;O#[{F_4]4-S" x="7495" y="17872" w="310" h="120">
+let wheelsSprite: Sprite = null
+</comment><comment id="x7.iuxVw/e:L.(C/;#aw" x="7850" y="17872" w="160" h="120">
+let wl = ""
+</comment><comment id=")1J6@(Aoggn.sW/fciW9" x="8055" y="17872" w="270" h="120">
+let wheelsImg: Image = null
+</comment><comment id="CII#bFj(c@`^4*lRf%L@" x="8370" y="17872" w="180" h="120">
+let paramValue = 0
+</comment><comment id="6=c_=[(g!`(MhNS@UYb~" x="8595" y="17872" w="480" h="120">
+jwc-26-0530-1000: was prev_Ctrl1_BPressed_Bool (turbo now on Menu)
+</comment><comment id="$F}`7gkTnC$2mB8s[2Q$" x="9120" y="17872" w="260" h="120">
+let botData: string[] = []
+</comment><comment id="@;5ZCu+f:SRR?G5EVg%b" x="9425" y="17872" w="180" h="120">
+let paramName = ""
+</comment><comment id="4Yq~US#g/t7o{+b~+y~=" x="9650" y="17872" w="190" h="120">
+let wheelHeight = 0
+</comment><comment id="o4%Y5l}km|^x4wWFGw$*" x="9885" y="17872" w="210" h="120">
+let configPageNum = 0
+</comment><comment id="/VqMl*w|;*{:!f;2nc{l" x="6836" y="13394" w="160" h="120">
+let maxValue = 0
+</comment><comment id="Yl+Uw_dRo=}UIC`Ad$Hn" x="10140" y="17872" w="290" h="120">
+jwc-26-0523-1900: REPLACED /\
+</comment><comment id="D{P*?{QFrWV(?7)PR;/j" x="10475" y="17872" w="310" h="120">
+let pageNum2: TextSprite = null
+</comment><comment id="c(bYI?$kDmjSq}Z4FHBn" x="10830" y="17872" w="290" h="120">
+let wrText: TextSprite = null
+</comment><comment id="(^(v{s)(|J,#?qdgGxl1" x="11165" y="17872" w="180" h="120">
+let wheelWidth = 0
+</comment><comment id="~+zx7U(GR4l?[GVu:v.p" x="11390" y="17872" w="210" h="120">
+let currentValue2 = 0
+</comment><comment id="5]Nqd4#fIM0B=lFen]8t" x="11645" y="17872" w="480" h="120">
+jwc-26-0518-1920: in the original file - they are not needed since the same variables are
+</comment><comment id="W%g$4b_RZ4}nYp00p;{U" x="12170" y="17872" w="280" h="120">
+let carSprite: Sprite = null
+</comment><comment id="cD@/lT%ENfIk=;boQLSG" x="12495" y="17872" w="190" h="120">
+let headerText = ""
+</comment><comment id="dmsAIpw/#7|L[+(v-%$=" x="12730" y="17872" w="480" h="120">
+jwc-26-0523-0500: NEW - Blink-tick counters for press-feedback (green flash -&gt; back to white) \/
+</comment><comment id="fTT3A~:I,d7CxL2(Bb/l" x="13255" y="17872" w="290" h="120">
+let wlText: TextSprite = null
+</comment><comment id="/KS*~i9xs0%`IV(`h9u7" x="13590" y="17872" w="160" h="120">
+let prevPage = 0
+</comment><comment id="F|U9CfCJArY$U?n3xkJE" x="0" y="18037" w="290" h="120">
+let title2: TextSprite = null
+</comment><comment id="K8Fuq7yW{fjfJ6KEpV@r" x="335" y="18037" w="270" h="120">
+let nav3: TextSprite = null
+</comment><comment id="--_!N!3{Q!C)i.~U+)]7" x="650" y="18037" w="250" h="120">
+let carBody: Image = null
+</comment><comment id="_Oz/y!I,1]EwY^;jn8gJ" x="945" y="18037" w="260" h="120">
+let nav: TextSprite = null
+</comment><comment id="[C20NBCK{_8@{gw{MmAB" x="1250" y="18037" w="300" h="120">
+let upArrow: TextSprite = null
+</comment><comment id="YjLFy{nALE/r5dnlX]t6" x="1595" y="18037" w="480" h="120">
+Each press sets its counter to CTRLBTN_BLINK_TICKS_INT; polling loop (50ms) decrements;
+</comment><comment id="G*}Vw+Be:O:lq_OA{-@{" x="2120" y="18037" w="480" h="120">
+jwc-26-0518-1920: already declared above (lines 681-811 equivalent). Keeping as archive reference.
+</comment><comment id="0Z#7uy)pn?T+!0Zaq[n*" x="2645" y="18037" w="300" h="120">
+let servoSprite: Sprite = null
+</comment><comment id="p9c;H]}a6?cHlV8PV=|y" x="2990" y="18037" w="330" h="120">
+let freezeText: TextSprite = null
+</comment><comment id="H($qP:3Mg7,5}9)/h8T2" x="3365" y="18037" w="170" h="120">
+let carBottom = 0
+</comment><comment id="oPp$8k?kXIkv/$;.ebtU" x="3580" y="18037" w="480" h="120">
+let scoreboard_BotSingle_KeyValuePairs_ArrayListOfText_1D: string[] = []
+</comment><comment id="feO_6}I3~V(DRgj%i9Y1" x="4105" y="18037" w="160" h="120">
+let carTop = 0
+</comment><comment id="]S}Vb_HK,I(6ybmS0O!O" x="4310" y="18037" w="160" h="120">
+let yPos = 0
+</comment><comment id="##Ysz+$NgC92`),W.?ZR" x="4515" y="18037" w="160" h="120">
+let carRight = 0
+</comment><comment id="q-DZza;](GP7$8xaclJW" x="4720" y="18037" w="300" h="120">
+let pageNum: TextSprite = null
+</comment><comment id="-V$h9[88H1#h3Ue;k+4N" x="5065" y="18037" w="160" h="120">
+let navText = ""
+</comment><comment id="!n?`/LyxM/{pRM}T-l)G" x="5270" y="18037" w="480" h="120">
+render forces color=7 (green) while counter&gt;0, color=1 (white) otherwise
+</comment><comment id="y9d7}IV!4i-ZfNyD=JBY" x="5795" y="18037" w="320" h="120">
+let downArrow: TextSprite = null
+</comment><comment id="Jw9TAg$)*+7O.o`V_)z)" x="6160" y="18037" w="220" h="120">
+let rightArmLength = 0
+</comment><comment id="k^r5P-d2gKeKo^,/@k-*" x="6425" y="18037" w="160" h="120">
+let carLeft = 0
+</comment><comment id="FfF3ogkuY/G.([`7Def!" x="6630" y="18037" w="290" h="120">
+jwc-26-0518-1920: ORIGINAL \/
+</comment><comment id="vOc]K?rp1U3PQMga%RBe" x="6965" y="18037" w="310" h="120">
+let botCount: TextSprite = null
+</comment><comment id="z[DE5a]c$j:on2o`:)@T" x="7320" y="18037" w="170" h="120">
+let carHeight = 0
+</comment><comment id="uEJ7VV4BhwNq4L0OK-#." x="7535" y="18037" w="370" h="120">
+let scoreboard_Bot_Found_Bool = false
+</comment><comment id="UvwArRcy`BB9oQ||Z1q~" x="7950" y="18037" w="280" h="120">
+let title: TextSprite = null
+</comment><comment id="ZRFuH;4#.ai.:RgGe)#@" x="8275" y="18037" w="160" h="120">
+let carWidth = 0
+</comment><comment id="5jO[cgx7`s~y%#IAa3)=" x="8480" y="18037" w="480" h="120">
+jwc-26-0523-1900: ctrlBtnAB_BlinkTicks_Int retired (no more A+B chord); arm-blink uses armLastMoved_Int instead
+</comment><comment id="DqBwpYt85QX6R)B:JGPk" x="9005" y="18037" w="250" h="120">
+let ch: TextSprite = null
+</comment><comment id="4*~uEy0Hg^UYVwZ`5hQx" x="9300" y="18037" w="230" h="120">
+let maxScrollOffset = 0
+</comment><comment id="GO-5Zxz4Pai0G-GdRG8e" x="9575" y="18037" w="260" h="120">
+let selectedParamIndex = 0
+</comment><comment id="!*,iUx;:1S6;%zshRe[c" x="9880" y="18037" w="280" h="120">
+let info2: TextSprite = null
+</comment><comment id="?CGxr|$R8F?;4G[Ity`o" x="10205" y="18037" w="160" h="120">
+let minValue = 0
+</comment><comment id="?QSy7@EcOjJ8~e%JN#XW" x="10410" y="18037" w="160" h="120">
+let yPos2 = 0
+</comment><comment id="Eqfj2gFkL}aF#IpK*Qx," x="10615" y="18037" w="180" h="120">
+let carCenterY = 0
+</comment><comment id="i]r@Yl[G?T/jS886SuD?" x="10840" y="18037" w="300" h="120">
+let botText: TextSprite = null
+</comment><comment id="Y=MWA=-e%l-qAJScUuWB" x="11185" y="18037" w="290" h="120">
+jwc-26-0518-1920: ORIGINAL /\
+</comment><comment id="V$I8)IoZQDZ6{~LIb9-?" x="11520" y="18037" w="200" h="120">
+let currentValue = 0
+</comment><comment id="gRYry@}GRK#^v(9{d(Hg" x="11765" y="18037" w="480" h="120">
+let network_DataPacket_Rcvd_MessageHeader_Value_AsBotId_Str = ""
+</comment><comment id="#+ORLj98ls|EM#@tV4+n" x="12290" y="18037" w="180" h="120">
+let carCenterX = 0
+</comment><comment id="EzDm9_tc`.xhXv`Bt/_K" x="12515" y="18037" w="310" h="120">
+let pageNum3: TextSprite = null
+</comment><comment id="^9H3rR[c/@+QlMQ5~)a`" x="12870" y="18037" w="240" h="120">
+let debugStatusText = ""
+</comment><comment id="NdUFcx]m~VLBFy=M/.XF" x="13155" y="18037" w="290" h="120">
+let title3: TextSprite = null
+</comment><comment id="PG,H=Xh#},w0FjKMu/ds" x="13490" y="18037" w="320" h="120">
+let botIdText: TextSprite = null
+</comment><comment id=";BvKE{)v94lTwMlog.bL" x="0" y="18202" w="240" h="120">
+jwc-26-0523-0500: NEW /\
+</comment><comment id="zdoxBr^5p@V%5WlCokE{" x="285" y="18202" w="480" h="120">
+let scoreboard_ColumnBackend_FieldNames_ArrayListOfText: string[] = []
+</comment><comment id="hS:%w,-VCokCO{@wl*6n" x="810" y="18202" w="160" h="120">
+let color = 0
+</comment><comment id="Nw|6k{7f=ne8MsDiB9@7" x="1015" y="18202" w="160" h="120">
+let ar = ""
+</comment><comment id="#J?#=`(p|Vg6ocRw1[Ud" x="1220" y="18202" w="290" h="120">
+let arText: TextSprite = null
+</comment><comment id="opMsv?E19t7W8m.O0QC%" x="1555" y="18202" w="480" h="120">
+let network_GroupChannel_NetworkDeviceManager_Base0_Int = 0
+</comment><comment id="XjD5`m)iFpLi;,UIR,H%" x="2080" y="18202" w="480" h="120">
+let scoreboard_ColumnFrontend_TitleNames_ArrayListOfText: string[] = []
+</comment><comment id="[OAVyPT#,#%z!PVCxpLq" x="2605" y="18202" w="160" h="120">
+let botIndex = 0
+</comment><comment id="/=h|e]PKodl[QJ}3F=IT" x="2810" y="18202" w="480" h="120">
+let network_DataPacket_Rcvd_MessageHeader_Key_AsBotId_Str = ""
+</comment><comment id="2RG`b2Z,NId/wG83:]OE" x="3335" y="18202" w="290" h="120">
+jwc-26-0523-1900: REPLACED /\
+</comment><comment id="!j:Qwnb|*gg[?ochA;3~" x="3670" y="18202" w="480" h="120">
+let network_DataPacket_Rcvd_FieldNames_ArrayListOfText: string[] = []
+</comment><comment id="5%#%=Q;5.#),jj5]T!M3" x="4195" y="18202" w="160" h="120">
+let al = ""
+</comment><comment id="d%Tf^(oMB8nr_naio%7a" x="4400" y="18202" w="220" h="120">
+let actualBotIndex = 0
+</comment><comment id="_o)MnuAP4sLMb^+,aV5%" x="4665" y="18202" w="280" h="120">
+let _codeComment_AsText = ""
+</comment><comment id="g%1AgpIa`Slgv0cpf?$P" x="4990" y="18202" w="290" h="120">
+let alText: TextSprite = null
+</comment><comment id="c[.r|p%l!{E)Jt9dsi*C" x="5325" y="18202" w="160" h="120">
+let botLine = ""
+</comment><comment id="hwMilB~wZ0r8=_r/p(1J" x="5530" y="18202" w="480" h="120">
+let network_DataPacket_Rcvd_ParsedIntoKeyValuePairs_ArrayList: string[] = []
+</comment><comment id="kJ[)A$oWT~]6.n@hM$vf" x="6055" y="18202" w="300" h="120">
+let w2rText: TextSprite = null
+</comment><comment id="=!A3x9Mzi;wkF*cuHR6!" x="6400" y="18202" w="250" h="120">
+let cycle_Current_Int = 0
+</comment><comment id="%ob7PiZBp6gMUsa1;Pl2" x="6695" y="18202" w="300" h="120">
+let w2lText: TextSprite = null
+</comment><comment id="6nVSfra)TuWYve?JCK82" x="7040" y="18202" w="160" h="120">
+let age = 0
+</comment><comment id="DFR=/VLO=/r:T$pHj~|l" x="7245" y="18202" w="170" h="120">
+let newValue2 = 0
+</comment><comment id="Gu%ck,c}uAM::07u3.;d" x="7460" y="18202" w="290" h="120">
+let header: TextSprite = null
+</comment><comment id="xvBm5T4iv_!ny;Yh!kmI" x="7041" y="13394" w="480" h="120">
+jwc 26-0713: last-rendered drive state (direction+turbo) for the render dirty-check (anti-lag)
+</comment></xml>

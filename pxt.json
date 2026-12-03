@@ -1,0 +1,32 @@
+{
+    "name": "26-0119-0121-Mb-Elecfreaks_Controller_RetroArcade-NetworkDeviceManager",
+    "version": "1.0.3",
+    "description": "",
+    "dependencies": {
+        "device": "*",
+        "arcade-text": "github:microsoft/arcade-text#v1.3.0",
+        "serial": "*",
+        "radio-broadcast": "*"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "4.1.32",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "tsprj",
+    "_comment_jwc_26-1117-2350": "jwc-26-1117-2350: NEW - version 1.0.2 -> 1.0.3 (patch bump): the Health_1 subtitle 'Timing' is now 'CPU' (centred x 25 -> 14); the SmartScreensUi web demo was updated to match. ORIGINAL subtitle: Timing.",
+    "_comment_jwc_26-1116-0950": "jwc-26-1116-0950: NEW - version 1.0.1 -> 1.0.2 (patch bump): on the Credits screen (page 4/4) the Menu : Advance label moved up one text row (y=113 -> 102, still centred at x=80) because it clobbered the neighbouring A:Next / B:Prev labels; the SmartScreensUi web demos were updated to match. ORIGINAL: ctrlCreditMenuAdvance.setPosition(80, 113).",
+    "_comment_jwc_26-1116-0930": "jwc-26-1116-0930: NEW - version 1.0.0 -> 1.0.1 (patch bump, text-only change): Credits screen wording now matches the bot (EnE Robo-B050 System / (Encourage-n-Empower) / with ETA / (Electronic Tech Assist)); the SmartScreensUi web demos were updated to match. ORIGINAL credit lines: QuestX AiBot / Educational Platform / Co-Developed with / Encourage and Empower.",
+    "_comment_jwc_26-1116-0530": "jwc-26-1116-0530: NEW - version 0.9.9 -> 1.0.0 (major bump, chosen by the user; no code change in this bump). The version-history comments (formerly _comment to _comment5) were moved to CHANGELOG.md, newest first, verbatim."
+}
